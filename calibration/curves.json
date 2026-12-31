@@ -1,0 +1,8 @@
+{
+ "week": [-0.153085, 0.103381, 0.71724, -0.022283, -0.042454, 0.120015],
+ "usual": [-0.114693, 0.509478, 0.106402],
+ "form": {
+  "week": "ln(1+N) = b0 + b1 s + b2 h + b3 s^2 + b4 h^2 + b5 s h, s = ln(1+satellite), h = ln(1+reanalysis)",
+  "usual": "ln(1+C) = c0 + c1 m + c2 m^2, m = ln(1 + mean of the usual sums of the two products)"
+ }
+}

@@ -1,0 +1,76 @@
+part,result,estimate,standard error,low 95,high 95
+"strength, main group",strength beside C,0.84658,0.08132,0.68347,1.0097
+"strength, main group",strength beside N,0.57657,0.09326,0.38952,0.76363
+"strength, main group","strength, N minus C",-0.27001,0.0888,-0.44812,-0.09189
+"strength, main group","redundancy, 1 - N/C",0.31894,0.09375,0.1309,0.50697
+"strength, main group",J beside N foretold from C,0.26175,0.04378,0.17394,0.34955
+"strength, main group","J beside N, foretold minus observed",0.09463,0.03391,0.02661,0.16265
+"ordinary weeks, main group","J beside N, reports",0.16712,0.03155,0.10383,0.2304
+"ordinary weeks, main group","J beside N, weeks without a report",0.06751,0.01317,0.0411,0.09392
+"ordinary weeks, main group","J beside N, reports minus weeks without a report",0.09961,0.03171,0.03601,0.16321
+"ordinary weeks, main group","J beside C, reports",0.62441,0.04848,0.52716,0.72165
+"ordinary weeks, main group","J beside C, weeks without a report",0.4047,0.05813,0.28811,0.5213
+"ordinary weeks, main group","J beside C, reports minus weeks without a report",0.2197,0.03148,0.15656,0.28285
+"rule in code, main group","rule in code against the number, change of the squared error, %",-20.19209,4.03573,-28.28674,-12.09743
+"rule in code, main group","rule in code against the number, change of the mean error in mm, %",0.22579,3.21781,-6.22832,6.6799
+"rule in code, main group",J beside C minus J beside N,0.45729,0.04011,0.37684,0.53774
+"levels, all reports","beside N, squared error: number",0.63513,0.08447,0.46577,0.80449
+"levels, all reports","beside N, squared error: place and time",0.5666,0.07594,0.41434,0.71886
+"levels, all reports","beside N, squared error: fact of the report",0.55633,0.07244,0.41109,0.70157
+"levels, all reports","beside N, squared error: rating of the author",0.5536,0.07293,0.40738,0.69983
+"levels, all reports","beside N, squared error: what the text says",0.53932,0.06646,0.40608,0.67256
+"levels, all reports","beside N, squared error: what the text says, without the rating",0.53708,0.06619,0.40437,0.66979
+"levels, all reports","beside N, place and time minus number",-0.06853,0.01585,-0.1003,-0.03676
+"levels, all reports","beside N, fact of the report minus place and time",-0.01027,0.00747,-0.02525,0.00471
+"levels, all reports","beside N, rating of the author minus fact of the report",-0.00273,0.00561,-0.01398,0.00852
+"levels, all reports","beside N, what the text says minus rating of the author",-0.01428,0.0124,-0.03915,0.01058
+"levels, all reports","beside N, what the text says, without the rating minus fact of the report",-0.01926,0.01369,-0.04671,0.0082
+"levels, main group","beside N, squared error: number",0.67224,0.10099,0.46967,0.8748
+"levels, main group","beside N, squared error: place and time",0.58983,0.08725,0.41483,0.76482
+"levels, main group","beside N, squared error: fact of the report",0.57128,0.07995,0.41092,0.73163
+"levels, main group","beside N, squared error: rating of the author",0.56699,0.07932,0.4079,0.72609
+"levels, main group","beside N, squared error: what the text says",0.57053,0.07667,0.41675,0.7243
+"levels, main group","beside N, squared error: what the text says, without the rating",0.5763,0.07788,0.42008,0.73252
+"levels, main group","beside N, place and time minus number",-0.08241,0.02067,-0.12387,-0.04095
+"levels, main group","beside N, fact of the report minus place and time",-0.01855,0.01452,-0.04768,0.01058
+"levels, main group","beside N, rating of the author minus fact of the report",-0.00428,0.00446,-0.01324,0.00467
+"levels, main group","beside N, what the text says minus rating of the author",0.00353,0.00845,-0.01341,0.02048
+"levels, main group","beside N, what the text says, without the rating minus fact of the report",0.00502,0.0079,-0.01083,0.02087
+"levels, all reports","beside C, squared error: number",4.00103,0.18913,3.62184,4.38022
+"levels, all reports","beside C, squared error: place and time",1.8242,0.22721,1.36868,2.27972
+"levels, all reports","beside C, squared error: fact of the report",1.46965,0.20318,1.0623,1.877
+"levels, all reports","beside C, squared error: rating of the author",1.45183,0.20026,1.05034,1.85332
+"levels, all reports","beside C, squared error: what the text says",1.23196,0.13619,0.95892,1.50499
+"levels, all reports","beside C, squared error: what the text says, without the rating",1.22176,0.13444,0.95223,1.49129
+"levels, all reports","beside C, place and time minus number",-2.17683,0.34393,-2.86638,-1.48729
+"levels, all reports","beside C, fact of the report minus place and time",-0.35455,0.08694,-0.52886,-0.18025
+"levels, all reports","beside C, rating of the author minus fact of the report",-0.01781,0.01577,-0.04942,0.0138
+"levels, all reports","beside C, what the text says minus rating of the author",-0.21988,0.0873,-0.39489,-0.04486
+"levels, all reports","beside C, what the text says, without the rating minus fact of the report",-0.24789,0.09432,-0.43699,-0.05878
+"levels, main group","beside C, squared error: number",4.03108,0.2149,3.60004,4.46211
+"levels, main group","beside C, squared error: place and time",1.78453,0.25926,1.26452,2.30453
+"levels, main group","beside C, squared error: fact of the report",1.36536,0.20526,0.95366,1.77705
+"levels, main group","beside C, squared error: rating of the author",1.36714,0.2079,0.95014,1.78413
+"levels, main group","beside C, squared error: what the text says",1.29411,0.19988,0.89321,1.69502
+"levels, main group","beside C, squared error: what the text says, without the rating",1.29973,0.19777,0.90305,1.6964
+"levels, main group","beside C, place and time minus number",-2.24655,0.34954,-2.94763,-1.54546
+"levels, main group","beside C, fact of the report minus place and time",-0.41917,0.11107,-0.64196,-0.19638
+"levels, main group","beside C, rating of the author minus fact of the report",0.00178,0.00686,-0.01198,0.01554
+"levels, main group","beside C, what the text says minus rating of the author",-0.07302,0.05466,-0.18266,0.03661
+"levels, main group","beside C, what the text says, without the rating minus fact of the report",-0.06563,0.05219,-0.17031,0.03905
+"kind of statement only, no model, all reports","text added, squared error: beside C minus beside N",-0.11823,0.05133,-0.22113,-0.01533
+"kind of statement only, no model, all reports","text added, per cent: beside C",-8.58448,2.82415,-14.24656,-2.9224
+"kind of statement only, no model, all reports","text added, per cent: beside N",-1.15584,1.29637,-3.7549,1.44322
+"kind of statement only, no model, all reports","text added, per cent: beside C minus beside N",-7.42864,2.39538,-12.23108,-2.6262
+"kind of statement only, no model, main group","text added, squared error: beside C minus beside N",-0.00686,0.00591,-0.01872,0.005
+"kind of statement only, no model, main group","text added, per cent: beside C",0.06034,0.31678,-0.57504,0.69572
+"kind of statement only, no model, main group","text added, per cent: beside N",1.35537,1.08878,-0.82845,3.53919
+"kind of statement only, no model, main group","text added, per cent: beside C minus beside N",-1.29503,0.98362,-3.26792,0.67786
+"text beside C and N, all reports","text added, squared error: beside C minus beside N",-0.20559,0.07842,-0.36283,-0.04836
+"text beside C and N, all reports","text added, per cent: beside C",-15.14466,4.25092,-23.66724,-6.62207
+"text beside C and N, all reports","text added, per cent: beside N",-2.57967,2.04309,-6.67581,1.51648
+"text beside C and N, all reports","text added, per cent: beside C minus beside N",-12.56499,3.1461,-18.87255,-6.25743
+"text beside C and N, main group","text added, squared error: beside C minus beside N",-0.07656,0.04963,-0.17611,0.02299
+"text beside C and N, main group","text added, per cent: beside C",-5.34137,3.90882,-13.18147,2.49874
+"text beside C and N, main group","text added, per cent: beside N",0.62304,1.49543,-2.37642,3.6225
+"text beside C and N, main group","text added, per cent: beside C minus beside N",-5.96441,3.26588,-12.51492,0.58611

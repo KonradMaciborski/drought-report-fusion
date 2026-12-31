@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+calibration/weeks.csv
+*.jsonl
+gauges.csv
+items.json
+weeks.json
+key.csv
+mask.csv

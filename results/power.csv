@@ -1,0 +1,24 @@
+plan,effect,O(N),M(N),O(U),M(U),Q,Rz,R0,error of O(N),over alone,again alone,adjust alone,loss alone,up to over in order,up to again in order,up to adjust in order,up to loss in order
+784,as observed,0.3564,0.5226,0.4253,0.4299,0.2038,126.9929,94.2747,0.02784,1.0,1.0,0.9994,0.9993,1.0,1.0,0.9994,0.9988
+784,two thirds,0.2376,0.4038,0.2835,0.2882,0.1359,84.6619,62.8498,0.02784,0.9984,1.0,0.4422,0.9284,0.9984,0.9984,0.4422,0.4316
+944,as observed,0.3564,0.5226,0.4253,0.4299,0.2038,126.9929,94.2747,0.02549,1.0,1.0,0.9999,0.9999,1.0,1.0,0.9999,0.9998
+944,two thirds,0.2376,0.4038,0.2835,0.2882,0.1359,84.6619,62.8498,0.02549,0.9997,1.0,0.4974,0.9651,0.9997,0.9997,0.4974,0.4922
+contrast,between the sets,inside the sets,error with 240 weeks
+drought,0.054,0.132,0.0209
+topic,0.0337,0.1009,0.0136
+topic with drought,0.0,0.1107,0.0071
+drought x topic,0.0165,0.1496,0.0113
+earlier lack of rain,0.0,0.1181,0.0076
+statement,0.0151,0.1849,0.0131
+green,0.0486,0.182,0.0208
+"drought, usual",0.0392,0.1138,0.0157
+"drought, used",0.0676,0.1351,0.0255
+label usual (I),0.0484,0.1717,0.0204
+label used (I_U),0.0615,0.1704,0.0244
+"time, no news, week",0.0929,0.191,0.0351
+"time, no news, used",0.0657,0.1507,0.0252
+"drought, time fixed",0.1105,0.1739,0.0406
+"drought, used, time fixed",0.0778,0.1681,0.0296
+"time x drought, week",0.0971,0.2211,0.0372
+"time x drought, used",0.0428,0.217,0.0206
+"remark, week",0.0643,0.2032,0.0262
